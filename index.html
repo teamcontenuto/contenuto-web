@@ -91,15 +91,23 @@
   .start li::before { content: "▶"; position: absolute; left: 18px; top: 14px; color: var(--pe); font-size: 13px; }
   @media (max-width: 860px) { .start .wrap { grid-template-columns: 1fr; gap: 32px; } }
 
+  /* Nosotros */
+  .about { display: grid; grid-template-columns: .9fr 1.1fr; gap: 48px; align-items: start; margin-bottom: 48px; }
+  .about h2 { font-size: clamp(38px, 5vw, 56px); line-height: 1.08; color: var(--ol); margin: 10px 0 0; }
+  .about .eyebrow, .eyebrow.sub { color: var(--mg); }
+  .about p { font-size: 18px; margin: 0 0 14px; }
+  .about b { color: var(--mg); }
+  .eyebrow.sub { margin: 0 0 16px; }
+  @media (max-width: 860px) { .about { grid-template-columns: 1fr; gap: 16px; } }
   /* Cómo trabajamos */
   .steps { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; counter-reset: s; }
   .step { background: #fff; border-radius: 20px; padding: 24px 20px; border-top: 6px solid var(--mg); }
   .step:nth-child(even) { border-top-color: var(--ol); }
   .step b { display: block; font-size: 13px; letter-spacing: .12em; color: var(--mg); }
   .step:nth-child(even) b { color: var(--ol); }
-  .step h3 { font-size: 18px; margin: 6px 0 8px; }
+  .step h3 { font-size: 17px; margin: 6px 0 8px; overflow-wrap: anywhere; }
   .step p { margin: 0; font-size: 14.5px; color: var(--mute); }
-  @media (max-width: 860px) { .steps { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 46%; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 10px; margin-right: -20px; padding-right: 20px; } .step { scroll-snap-align: start; } }
+  @media (max-width: 860px) { .steps { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 56%; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 10px; margin-right: -20px; padding-right: 20px; } .step { scroll-snap-align: start; } }
 
   /* Clientes */
   .clients { background: #fff; border-radius: 28px; padding: 40px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 32px 28px; align-items: center; justify-items: center; }
@@ -133,9 +141,8 @@
   <nav class="wrap nav" aria-label="Principal">
     <a href="#inicio" class="brand" aria-label="Contenuto Creative Agency, inicio"><img src="/img/paleta.webp" alt="" width="160" height="320"><span class="bt"><span class="lob">Contenuto</span><small>Creative Agency</small></span></a>
     <ul>
+      <li><a href="#nosotros">Nosotros</a></li>
       <li><a href="#servicios">Servicios</a></li>
-      <li><a href="#plan-start">Plan Start</a></li>
-      <li><a href="#proceso">Cómo trabajamos</a></li>
       <li><a href="#clientes">Clientes</a></li>
     </ul>
     <a class="btn mg" href="#contacto">Hablemos</a>
@@ -192,12 +199,19 @@
     </div>
   </section>
 
-  <section class="block" id="proceso">
+  <section class="block" id="nosotros">
     <div class="wrap">
-      <div class="head">
-        <p class="eyebrow">Cómo trabajamos</p>
-        <h2 class="lob">De la idea al plano final</h2>
+      <div class="about">
+        <div>
+          <p class="eyebrow">Nosotros</p>
+          <h2 class="lob">Comunicar mejor, no publicar más</h2>
+        </div>
+        <div>
+          <p>Somos <b>Contenuto Creative Agency</b>, una agencia dominicana fundada en 2021, con un equipo que suma <b>más de 6 años</b> creando contenido para marcas.</p>
+          <p>Creemos que una marca no crece por publicar más, sino por comunicar mejor. Por eso unimos estrategia, producción audiovisual y diseño en un mismo equipo, para que tu marca se vea profesional y suene a ti.</p>
+        </div>
       </div>
+      <p class="eyebrow sub">Cómo trabajamos</p>
       <div class="steps">
         <div class="step"><b>01</b><h3>Conceptualizamos</h3><p>Conocemos tu marca.</p></div>
         <div class="step"><b>02</b><h3>Planificamos</h3><p>Ideas y guiones.</p></div>
