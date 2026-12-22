@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Contenuto · Agencia creativa de contenido para redes sociales</title>
-<meta name="description" content="Contenuto es una agencia creativa en República Dominicana. Planificamos, producimos y diseñamos el contenido de tu marca para redes sociales.">
-<meta property="og:title" content="Contenuto · Creative Agency">
+<title>Contenuto Creative Agency</title>
+<meta name="description" content="Contenuto Creative Agency: estrategia, producción y diseño de contenido para redes sociales en República Dominicana. Desde 2021.">
+<meta property="og:title" content="Contenuto Creative Agency">
 <meta property="og:description" content="Nosotros planificamos y creamos. Tú lo llevas a tus redes.">
 <meta property="og:image" content="https://contenuto-web.vercel.app/img/equipo.webp">
 <meta property="og:url" content="https://contenuto-web.vercel.app/">
@@ -36,7 +36,9 @@
   .nav { display: flex; align-items: center; justify-content: space-between; height: 72px; }
   .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
   .brand img { height: 44px; width: auto; }
-  .brand .lob { font-size: 30px; color: var(--ol); line-height: 1; }
+  .brand .bt { display: grid; line-height: 1; }
+  .brand .lob { font-size: 30px; color: var(--ol); }
+  .brand small { font-size: 11px; color: var(--mg); text-align: right; letter-spacing: .02em; margin-top: 2px; }
   .nav ul { display: flex; gap: 28px; list-style: none; margin: 0; padding: 0; font-size: 15px; }
   .nav ul a { text-decoration: none; }
   .nav ul a:hover { color: var(--mg); }
@@ -48,6 +50,9 @@
   .hero .wrap { display: grid; grid-template-columns: 1.1fr .9fr; gap: 40px; align-items: center; padding: 72px 0 0; }
   .hero h1 { font-size: clamp(44px, 6.4vw, 80px); line-height: 1.02; margin: 14px 0 18px; }
   .hero p.lead { font-size: 19px; max-width: 520px; opacity: .95; margin: 0 0 30px; }
+  .hero .stats { display: flex; gap: 36px; margin: 0 0 30px; }
+  .hero .stats b { display: block; font-size: 34px; line-height: 1; font-weight: 700; }
+  .hero .stats span { font-size: 13px; opacity: .85; }
   .hero .ctas { display: flex; gap: 14px; flex-wrap: wrap; padding-bottom: 72px; }
   .hero .photo { align-self: end; border-radius: 28px 28px 0 0; overflow: hidden; box-shadow: 0 -10px 40px rgba(60,0,20,.25); }
   .hero .photo img { width: 100%; height: auto; aspect-ratio: 4/5; object-fit: cover; object-position: center 70%; }
@@ -64,11 +69,15 @@
   .head p { font-size: 17px; color: var(--mute); margin: 0; }
   .head .eyebrow { color: var(--mg); }
 
-  .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
-  .svc { background: #fff; border-radius: 22px; padding: 28px; }
-  .svc .n { font-family: 'Lobster', cursive; font-size: 40px; color: var(--mg); line-height: 1; }
+  .services { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; }
+  .svc { background: #fff; border-radius: 20px; padding: 22px 20px; }
+  @media (max-width: 860px) {
+    .services { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 62%; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 10px; margin-right: -20px; padding-right: 20px; }
+    .svc { scroll-snap-align: start; }
+  }
+  .svc .n { font-family: 'Lobster', cursive; font-size: 34px; color: var(--mg); line-height: 1; }
   .svc:nth-child(even) .n { color: var(--ol); }
-  .svc h3 { font-size: 20px; margin: 12px 0 8px; }
+  .svc h3 { font-size: 17px; line-height: 1.25; margin: 10px 0 6px; }
   .svc p { margin: 0; color: var(--mute); font-size: 15px; }
 
   /* Plan Start */
@@ -90,13 +99,12 @@
   .step:nth-child(even) b { color: var(--ol); }
   .step h3 { font-size: 18px; margin: 6px 0 8px; }
   .step p { margin: 0; font-size: 14.5px; color: var(--mute); }
-  @media (max-width: 960px) { .steps { grid-template-columns: 1fr 1fr; } }
-  @media (max-width: 560px) { .steps { grid-template-columns: 1fr; } }
+  @media (max-width: 860px) { .steps { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 46%; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 10px; margin-right: -20px; padding-right: 20px; } .step { scroll-snap-align: start; } }
 
   /* Clientes */
   .clients { background: #fff; border-radius: 28px; padding: 40px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 32px 28px; align-items: center; justify-items: center; }
-  .clients img { max-height: 64px; width: auto; filter: grayscale(1) contrast(1.15); opacity: .85; transition: filter .25s, opacity .25s; }
-  .clients img:hover { filter: none; opacity: 1; }
+  .clients img { max-height: 64px; width: auto; transition: transform .25s; }
+  .clients img:hover { transform: scale(1.06); }
   @media (max-width: 860px) { .clients { grid-template-columns: repeat(2, 1fr); padding: 28px; } }
 
   /* Equipo y contacto */
@@ -123,7 +131,7 @@
 
 <header>
   <nav class="wrap nav" aria-label="Principal">
-    <a href="#inicio" class="brand" aria-label="Contenuto, inicio"><img src="/img/paleta.webp" alt="" width="160" height="320"><span class="lob">Contenuto</span></a>
+    <a href="#inicio" class="brand" aria-label="Contenuto Creative Agency, inicio"><img src="/img/paleta.webp" alt="" width="160" height="320"><span class="bt"><span class="lob">Contenuto</span><small>Creative Agency</small></span></a>
     <ul>
       <li><a href="#servicios">Servicios</a></li>
       <li><a href="#plan-start">Plan Start</a></li>
@@ -138,12 +146,12 @@
   <section class="hero">
     <div class="wrap">
       <div>
-        <p class="eyebrow" style="opacity:.85">Creative Agency · República Dominicana</p>
+        <p class="eyebrow" style="opacity:.85">Contenuto Creative Agency · República Dominicana</p>
         <h1 class="lob">Nosotros planificamos y creamos. Tú lo llevas a tus redes.</h1>
-        <p class="lead">Estrategia, producción audiovisual y diseño para que tu marca comunique de forma profesional, coherente y constante.</p>
+        <p class="lead">Estrategia, producción y diseño para que tu marca comunique con constancia.</p>
+        <div class="stats"><div><b>2021</b><span>Fundada</span></div><div><b>+6</b><span>años de experiencia</span></div></div>
         <div class="ctas">
           <a class="btn wh" href="#contacto">Hablemos de tu marca</a>
-          <a class="btn ghost" href="#plan-start">Conoce el Plan Start</a>
         </div>
       </div>
       <div class="photo"><img src="/img/equipo.webp" alt="El equipo de Contenuto trabajando en una producción" width="900" height="1273"></div>
@@ -156,14 +164,13 @@
       <div class="head">
         <p class="eyebrow">Servicios</p>
         <h2 class="lob">Contenido que conecta</h2>
-        <p>Nos encargamos de todo lo que hay detrás de una publicación: la idea, la planificación, la producción y el diseño.</p>
       </div>
       <div class="services">
-        <div class="svc"><span class="n">01</span><h3>Estrategia de contenido</h3><p>Definimos qué decir, a quién y cuándo: pilares, temas, tono y calendario para tu marca.</p></div>
-        <div class="svc"><span class="n">02</span><h3>Producción audiovisual</h3><p>Jornadas de grabación con filmmaker, iluminación y audio profesional. Reels listos para publicar.</p></div>
-        <div class="svc"><span class="n">03</span><h3>Diseño y branding</h3><p>Carruseles, artes y una línea gráfica coherente que hace que tu marca se reconozca.</p></div>
-        <div class="svc"><span class="n">04</span><h3>Cobertura de eventos</h3><p>Contamos tus lanzamientos, aniversarios y eventos con piezas pensadas para redes.</p></div>
-        <div class="svc"><span class="n">05</span><h3>Manejo de redes</h3><p>Nos ocupamos de tus cuentas de forma continua para que tú te enfoques en tu negocio.</p></div>
+        <div class="svc"><span class="n">01</span><h3>Estrategia de contenido</h3><p>Qué decir, a quién y cuándo.</p></div>
+        <div class="svc"><span class="n">02</span><h3>Producción audiovisual</h3><p>Reels grabados con equipo profesional.</p></div>
+        <div class="svc"><span class="n">03</span><h3>Diseño y branding</h3><p>Carruseles, artes y línea gráfica.</p></div>
+        <div class="svc"><span class="n">04</span><h3>Cobertura de eventos</h3><p>Tus eventos, contados para redes.</p></div>
+        <div class="svc"><span class="n">05</span><h3>Manejo de redes</h3><p>Tus cuentas al día, todo el año.</p></div>
       </div>
     </div>
   </section>
@@ -173,16 +180,14 @@
       <div>
         <p class="eyebrow">Programa de 90 días</p>
         <h2 class="lob">Plan Start</h2>
-        <p class="lead">Una base de contenido profesional para empezar a construir tu presencia digital. Nuestro equipo planifica, desarrolla y produce; tú mantienes el control de tus redes.</p>
+        <p class="lead">90 días para construir una base de contenido profesional. Nosotros lo creamos; tú lo publicas.</p>
         <a class="btn wh" href="#contacto">Quiero el Plan Start</a>
       </div>
       <ul>
-        <li><b>24 piezas para el feed</b> entre carruseles y artes estáticos.</li>
-        <li><b>Una jornada de producción audiovisual</b> profesional, con filmmaker, para grabar hasta 8 reels.</li>
-        <li><b>Edición de los videos</b> y diseño de todas las piezas.</li>
-        <li><b>Captions</b> escritos para cada publicación.</li>
-        <li><b>Temas, enfoques y calendario</b> de contenido para los 90 días.</li>
-        <li><b>Una guía de publicación</b> con las piezas, sus captions y el orden recomendado.</li>
+        <li><b>24 piezas</b> para el feed.</li>
+        <li><b>1 jornada de producción</b> con filmmaker: hasta 8 reels.</li>
+        <li><b>Edición, diseño y captions</b> incluidos.</li>
+        <li><b>Calendario y guía</b> de publicación.</li>
       </ul>
     </div>
   </section>
@@ -194,11 +199,11 @@
         <h2 class="lob">De la idea al plano final</h2>
       </div>
       <div class="steps">
-        <div class="step"><b>01</b><h3>Conceptualizamos</h3><p>Conocemos tu marca, tus objetivos y el contenido que necesita.</p></div>
-        <div class="step"><b>02</b><h3>Planificamos</h3><p>Desarrollamos las ideas y la estructura de los videos antes de grabar.</p></div>
-        <div class="step"><b>03</b><h3>Producimos</h3><p>Dirigimos y grabamos con equipo profesional de video, iluminación y audio.</p></div>
-        <div class="step"><b>04</b><h3>Editamos</h3><p>Convertimos el material en piezas listas para tus plataformas.</p></div>
-        <div class="step"><b>05</b><h3>Entregamos</h3><p>Todo optimizado en formato vertical para redes sociales.</p></div>
+        <div class="step"><b>01</b><h3>Conceptualizamos</h3><p>Conocemos tu marca.</p></div>
+        <div class="step"><b>02</b><h3>Planificamos</h3><p>Ideas y guiones.</p></div>
+        <div class="step"><b>03</b><h3>Producimos</h3><p>Grabamos con equipo pro.</p></div>
+        <div class="step"><b>04</b><h3>Editamos</h3><p>Piezas listas para redes.</p></div>
+        <div class="step"><b>05</b><h3>Entregamos</h3><p>En formato vertical.</p></div>
       </div>
     </div>
   </section>
@@ -228,7 +233,7 @@
     <div class="wrap">
       <div>
         <h2 class="lob">Tu marca merece una estrategia tan buena como tu negocio.</h2>
-        <p class="lead">Construyamos juntos una presencia digital que conecte, diferencie y genere resultados.</p>
+        
         <ul class="info">
           <li>📸 <a href="https://www.instagram.com/contenutord/" target="_blank" rel="noopener">@contenutord</a></li>
           <li>📞 <a href="tel:+18096061147">809-606-1147</a> · <a href="tel:+18097808079">809-780-8079</a></li>
@@ -236,10 +241,9 @@
         </ul>
         <div class="ctas">
           <a class="btn wh" href="https://api.whatsapp.com/send?phone=18097808079&amp;text=%C2%A1Hola!%20Me%20gustar%C3%ADa%20conocer%20m%C3%A1s%20sobre%20los%20servicios%20de%20Contenuto.%20%F0%9F%8D%89%F0%9F%A4%8D" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
-          <a class="btn ghost" href="mailto:team@contenutord.com">Envíanos un correo</a>
         </div>
       </div>
-      <div class="photo"><img src="/img/fundadoras.webp" alt="Las fundadoras de Contenuto" width="620" height="769"></div>
+      <div class="photo"><img src="/img/fundadoras.webp" alt="Las fundadoras de Contenuto Creative Agency" width="620" height="769"></div>
     </div>
   </section>
 </main>
@@ -247,7 +251,7 @@
 <footer>
   <div class="wrap">
     <span class="lob">Contenuto</span>
-    <span>Creative Agency · República Dominicana · © 2026</span>
+    <span>Creative Agency · República Dominicana · Desde 2021</span>
   </div>
 </footer>
 
