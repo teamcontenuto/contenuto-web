@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contenuto · Agencia creativa de contenido para redes sociales</title>
+<meta name="description" content="Contenuto es una agencia creativa en República Dominicana. Planificamos, producimos y diseñamos el contenido de tu marca para redes sociales.">
+<meta property="og:title" content="Contenuto · Creative Agency">
+<meta property="og:description" content="Nosotros planificamos y creamos. Tú lo llevas a tus redes.">
+<meta property="og:image" content="/img/equipo.webp">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#BA194D">
+<link rel="icon" href="/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lobster&family=Poppins:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  :root { --mg: #BA194D; --mg-d: #8F1239; --ol: #4D5223; --ol-d: #3A3F18; --pe: #F4B998; --cr: #F6F1E9; --bl: #FBE9EF; --ink: #2B2B22; --mute: #6E6A5E; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font-family: 'Poppins', system-ui, sans-serif; color: var(--ink); background: var(--cr); line-height: 1.6; }
+  img { max-width: 100%; display: block; }
+  a { color: inherit; }
+  .wrap { width: min(1120px, 100% - 40px); margin: 0 auto; }
+  .lob { font-family: 'Lobster', cursive; font-weight: 400; }
+  .eyebrow { font-weight: 700; font-size: 13px; letter-spacing: .16em; text-transform: uppercase; }
+  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 14px 26px; border-radius: 999px; font-weight: 600; text-decoration: none; transition: transform .2s, box-shadow .2s; }
+  .btn:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(0,0,0,.15); }
+  .btn.mg { background: var(--mg); color: #fff; }
+  .btn.wh { background: #fff; color: var(--mg); }
+  .btn.ghost { border: 2px solid #fff; color: #fff; }
+
+  /* Navegación */
+  header { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.94); backdrop-filter: blur(8px); border-bottom: 1px solid #EDE6D6; }
+  .nav { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+  .brand img { height: 44px; width: auto; }
+  .brand .lob { font-size: 30px; color: var(--ol); line-height: 1; }
+  .nav ul { display: flex; gap: 28px; list-style: none; margin: 0; padding: 0; font-size: 15px; }
+  .nav ul a { text-decoration: none; }
+  .nav ul a:hover { color: var(--mg); }
+  .nav .btn { padding: 10px 20px; font-size: 14px; }
+  @media (max-width: 860px) { .nav ul { display: none; } }
+
+  /* Portada */
+  .hero { background: radial-gradient(120% 120% at 20% 20%, #C8295C 0%, var(--mg) 45%, var(--mg-d) 100%); color: #fff; overflow: hidden; }
+  .hero .wrap { display: grid; grid-template-columns: 1.1fr .9fr; gap: 40px; align-items: center; padding: 72px 0 0; }
+  .hero h1 { font-size: clamp(44px, 6.4vw, 80px); line-height: 1.02; margin: 14px 0 18px; }
+  .hero p.lead { font-size: 19px; max-width: 520px; opacity: .95; margin: 0 0 30px; }
+  .hero .ctas { display: flex; gap: 14px; flex-wrap: wrap; padding-bottom: 72px; }
+  .hero .photo { align-self: end; border-radius: 28px 28px 0 0; overflow: hidden; box-shadow: 0 -10px 40px rgba(60,0,20,.25); }
+  .hero .photo img { width: 100%; height: auto; aspect-ratio: 4/5; object-fit: cover; object-position: center 70%; }
+  @media (max-width: 860px) { .hero .wrap { grid-template-columns: 1fr; padding-top: 48px; } .hero .ctas { padding-bottom: 8px; } }
+  .ribbon { background: var(--ol); color: #EDE6D6; font-weight: 700; letter-spacing: .22em; font-size: 13px; white-space: nowrap; overflow: hidden; padding: 12px 0; }
+  .ribbon span { display: inline-block; padding-right: 2em; }
+  @media (prefers-reduced-motion: no-preference) { .ribbon .run { display: inline-block; animation: run 40s linear infinite; } }
+  @keyframes run { to { transform: translateX(-50%); } }
+
+  /* Secciones */
+  section.block { padding: 96px 0; }
+  .head { max-width: 680px; margin-bottom: 44px; }
+  .head h2 { font-size: clamp(38px, 5vw, 56px); line-height: 1.08; color: var(--ol); margin: 10px 0 12px; }
+  .head p { font-size: 17px; color: var(--mute); margin: 0; }
+  .head .eyebrow { color: var(--mg); }
+
+  .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
+  .svc { background: #fff; border-radius: 22px; padding: 28px; }
+  .svc .n { font-family: 'Lobster', cursive; font-size: 40px; color: var(--mg); line-height: 1; }
+  .svc:nth-child(even) .n { color: var(--ol); }
+  .svc h3 { font-size: 20px; margin: 12px 0 8px; }
+  .svc p { margin: 0; color: var(--mute); font-size: 15px; }
+
+  /* Plan Start */
+  .start { background: radial-gradient(120% 120% at 70% 10%, #5A6029 0%, var(--ol) 50%, var(--ol-d) 100%); color: #fff; }
+  .start .wrap { display: grid; grid-template-columns: .9fr 1.1fr; gap: 56px; align-items: center; }
+  .start h2 { font-size: clamp(44px, 6vw, 72px); line-height: 1; margin: 12px 0 16px; }
+  .start .eyebrow { color: var(--pe); }
+  .start p.lead { font-size: 18px; opacity: .92; margin: 0 0 28px; }
+  .start ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+  .start li { background: rgba(255,255,255,.1); border-radius: 16px; padding: 14px 18px 14px 48px; position: relative; font-size: 15.5px; }
+  .start li::before { content: "▶"; position: absolute; left: 18px; top: 14px; color: var(--pe); font-size: 13px; }
+  @media (max-width: 860px) { .start .wrap { grid-template-columns: 1fr; gap: 32px; } }
+
+  /* Cómo trabajamos */
+  .steps { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; counter-reset: s; }
+  .step { background: #fff; border-radius: 20px; padding: 24px 20px; border-top: 6px solid var(--mg); }
+  .step:nth-child(even) { border-top-color: var(--ol); }
+  .step b { display: block; font-size: 13px; letter-spacing: .12em; color: var(--mg); }
+  .step:nth-child(even) b { color: var(--ol); }
+  .step h3 { font-size: 18px; margin: 6px 0 8px; }
+  .step p { margin: 0; font-size: 14.5px; color: var(--mute); }
+  @media (max-width: 960px) { .steps { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 560px) { .steps { grid-template-columns: 1fr; } }
+
+  /* Clientes */
+  .clients { background: #fff; border-radius: 28px; padding: 40px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 32px 28px; align-items: center; justify-items: center; }
+  .clients img { max-height: 64px; width: auto; filter: grayscale(1) contrast(1.15); opacity: .85; transition: filter .25s, opacity .25s; }
+  .clients img:hover { filter: none; opacity: 1; }
+  @media (max-width: 860px) { .clients { grid-template-columns: repeat(2, 1fr); padding: 28px; } }
+
+  /* Equipo y contacto */
+  .contact { background: radial-gradient(120% 120% at 20% 20%, #C8295C 0%, var(--mg) 45%, var(--mg-d) 100%); color: #fff; overflow: hidden; }
+  .contact .wrap { display: grid; grid-template-columns: 1.15fr .85fr; gap: 40px; align-items: end; padding-top: 88px; }
+  .contact h2 { font-size: clamp(38px, 5vw, 60px); line-height: 1.08; margin: 0 0 16px; }
+  .contact p.lead { font-size: 19px; margin: 0 0 32px; max-width: 540px; }
+  .contact .info { display: grid; gap: 12px; font-size: 17px; margin: 0 0 32px; padding: 0; list-style: none; }
+  .contact .info a { text-decoration: none; }
+  .contact .info a:hover { text-decoration: underline; }
+  .contact .ctas { display: flex; gap: 14px; flex-wrap: wrap; padding-bottom: 88px; }
+  .contact .photo img { width: 100%; height: auto; max-width: 460px; margin-left: auto; }
+  @media (max-width: 860px) { .contact .wrap { grid-template-columns: 1fr; padding-top: 64px; } .contact .ctas { padding-bottom: 24px; } }
+
+  footer { background: var(--ink); color: #CFC7B1; font-size: 14px; padding: 28px 0; }
+  footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; align-items: center; }
+  footer .lob { color: #fff; font-size: 26px; }
+
+  .wa { position: fixed; right: 20px; bottom: 20px; z-index: 20; width: 58px; height: 58px; border-radius: 50%; background: #25D366; display: grid; place-items: center; box-shadow: 0 8px 22px rgba(0,0,0,.25); }
+  .wa svg { width: 30px; height: 30px; fill: #fff; }
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="wrap nav" aria-label="Principal">
+    <a href="#inicio" class="brand" aria-label="Contenuto, inicio"><img src="/img/paleta.webp" alt="" width="160" height="320"><span class="lob">Contenuto</span></a>
+    <ul>
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#plan-start">Plan Start</a></li>
+      <li><a href="#proceso">Cómo trabajamos</a></li>
+      <li><a href="#clientes">Clientes</a></li>
+    </ul>
+    <a class="btn mg" href="#contacto">Hablemos</a>
+  </nav>
+</header>
+
+<main id="inicio">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow" style="opacity:.85">Creative Agency · República Dominicana</p>
+        <h1 class="lob">Nosotros planificamos y creamos. Tú lo llevas a tus redes.</h1>
+        <p class="lead">Estrategia, producción audiovisual y diseño para que tu marca comunique de forma profesional, coherente y constante.</p>
+        <div class="ctas">
+          <a class="btn wh" href="#contacto">Hablemos de tu marca</a>
+          <a class="btn ghost" href="#plan-start">Conoce el Plan Start</a>
+        </div>
+      </div>
+      <div class="photo"><img src="/img/equipo.webp" alt="El equipo de Contenuto trabajando en una producción" width="900" height="1273"></div>
+    </div>
+  </section>
+  <div class="ribbon" aria-hidden="true"><span class="run"><span>CONTENT CREATION · STRATEGY · BRANDING ·</span><span>CONTENT CREATION · STRATEGY · BRANDING ·</span><span>CONTENT CREATION · STRATEGY · BRANDING ·</span><span>CONTENT CREATION · STRATEGY · BRANDING ·</span><span>CONTENT CREATION · STRATEGY · BRANDING ·</span><span>CONTENT CREATION · STRATEGY · BRANDING ·</span></span></div>
+
+  <section class="block" id="servicios">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Servicios</p>
+        <h2 class="lob">Contenido que conecta</h2>
+        <p>Nos encargamos de todo lo que hay detrás de una publicación: la idea, la planificación, la producción y el diseño.</p>
+      </div>
+      <div class="services">
+        <div class="svc"><span class="n">01</span><h3>Estrategia de contenido</h3><p>Definimos qué decir, a quién y cuándo: pilares, temas, tono y calendario para tu marca.</p></div>
+        <div class="svc"><span class="n">02</span><h3>Producción audiovisual</h3><p>Jornadas de grabación con filmmaker, iluminación y audio profesional. Reels listos para publicar.</p></div>
+        <div class="svc"><span class="n">03</span><h3>Diseño y branding</h3><p>Carruseles, artes y una línea gráfica coherente que hace que tu marca se reconozca.</p></div>
+        <div class="svc"><span class="n">04</span><h3>Cobertura de eventos</h3><p>Contamos tus lanzamientos, aniversarios y eventos con piezas pensadas para redes.</p></div>
+        <div class="svc"><span class="n">05</span><h3>Manejo de redes</h3><p>Nos ocupamos de tus cuentas de forma continua para que tú te enfoques en tu negocio.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block start" id="plan-start">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Programa de 90 días</p>
+        <h2 class="lob">Plan Start</h2>
+        <p class="lead">Una base de contenido profesional para empezar a construir tu presencia digital. Nuestro equipo planifica, desarrolla y produce; tú mantienes el control de tus redes.</p>
+        <a class="btn wh" href="#contacto">Quiero el Plan Start</a>
+      </div>
+      <ul>
+        <li><b>24 piezas para el feed</b> entre carruseles y artes estáticos.</li>
+        <li><b>Una jornada de producción audiovisual</b> profesional, con filmmaker, para grabar hasta 8 reels.</li>
+        <li><b>Edición de los videos</b> y diseño de todas las piezas.</li>
+        <li><b>Captions</b> escritos para cada publicación.</li>
+        <li><b>Temas, enfoques y calendario</b> de contenido para los 90 días.</li>
+        <li><b>Una guía de publicación</b> con las piezas, sus captions y el orden recomendado.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block" id="proceso">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Cómo trabajamos</p>
+        <h2 class="lob">De la idea al plano final</h2>
+      </div>
+      <div class="steps">
+        <div class="step"><b>01</b><h3>Conceptualizamos</h3><p>Conocemos tu marca, tus objetivos y el contenido que necesita.</p></div>
+        <div class="step"><b>02</b><h3>Planificamos</h3><p>Desarrollamos las ideas y la estructura de los videos antes de grabar.</p></div>
+        <div class="step"><b>03</b><h3>Producimos</h3><p>Dirigimos y grabamos con equipo profesional de video, iluminación y audio.</p></div>
+        <div class="step"><b>04</b><h3>Editamos</h3><p>Convertimos el material en piezas listas para tus plataformas.</p></div>
+        <div class="step"><b>05</b><h3>Entregamos</h3><p>Todo optimizado en formato vertical para redes sociales.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="clientes" style="padding-top:0">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Portafolio</p>
+        <h2 class="lob">Marcas que confían en nosotros</h2>
+      </div>
+      <div class="clients">
+        <img src="/img/cliente-dr-gian-contreras.webp" alt="Dr. Gian Contreras">
+        <img src="/img/cliente-imagenes-digitales.webp" alt="Imágenes Digitales">
+        <img src="/img/cliente-innova4d.webp" alt="Innova4D Dominicana">
+        <img src="/img/cliente-dr-molina.webp" alt="Dr. Molina, cirujano plástico">
+        <img src="/img/cliente-coref.webp" alt="COREF by Dr. Ovalle">
+        <img src="/img/cliente-odontologique.webp" alt="Odontologique">
+        <img src="/img/cliente-initium.webp" alt="Initium Immigration">
+        <img src="/img/cliente-cbao.webp" alt="CBAO Engineering &amp; Construction">
+        <img src="/img/cliente-ecos.webp" alt="ECOS Digital Dentistry Consulting">
+        <img src="/img/cliente-raful-sicard.webp" alt="Raful Sicard &amp; Asoc.">
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contacto">
+    <div class="wrap">
+      <div>
+        <h2 class="lob">Tu marca merece una estrategia tan buena como tu negocio.</h2>
+        <p class="lead">Construyamos juntos una presencia digital que conecte, diferencie y genere resultados.</p>
+        <ul class="info">
+          <li>📸 <a href="https://www.instagram.com/contenutord/" target="_blank" rel="noopener">@contenutord</a></li>
+          <li>📞 <a href="tel:+18096061147">809-606-1147</a> · <a href="tel:+18097808079">809-780-8079</a></li>
+          <li>✉️ <a href="mailto:team@contenutord.com">team@contenutord.com</a></li>
+        </ul>
+        <div class="ctas">
+          <a class="btn wh" href="https://wa.me/18096061147?text=Hola%20Contenuto%2C%20quiero%20hablar%20de%20mi%20marca%20%F0%9F%8D%89" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
+          <a class="btn ghost" href="mailto:team@contenutord.com">Envíanos un correo</a>
+        </div>
+      </div>
+      <div class="photo"><img src="/img/fundadoras.webp" alt="Las fundadoras de Contenuto" width="620" height="769"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="lob">Contenuto</span>
+    <span>Creative Agency · República Dominicana · © 2026</span>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/18096061147?text=Hola%20Contenuto%2C%20quiero%20hablar%20de%20mi%20marca%20%F0%9F%8D%89" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3 29l7.3-1.9c1.8 1 3.9 1.5 5.9 1.5 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.3 1.1 1.2-4.2-.3-.4c-1.1-1.7-1.6-3.6-1.6-5.5 0-5.8 4.8-10.5 10.7-10.5s10.7 4.7 10.7 10.5S21.9 26.1 16 26.1zm5.9-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7.1-.1.3-.4.5-.6.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6-.1-.2-.7-1.7-1-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.1 1.4 3.3c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
+</a>
+</body>
+</html>
